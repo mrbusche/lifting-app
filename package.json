@@ -15,7 +15,7 @@
     "prepare": "vp config"
   },
   "devDependencies": {
-    "@sveltejs/adapter-auto": "9.0.0",
+    "@sveltejs/adapter-auto": "10.0.0",
     "@sveltejs/adapter-netlify": "7.1.1",
     "@sveltejs/kit": "3.5.0",
     "@sveltejs/vite-plugin-svelte": "7.3.3",
@@ -34,7 +34,7 @@
   "devEngines": {
     "packageManager": {
       "name": "npm",
-      "version": ">=11.19.1",
+      "version": ">=12.0.0",
       "onFail": "download"
     }
   },
