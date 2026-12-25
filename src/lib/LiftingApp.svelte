@@ -454,8 +454,8 @@
             )}
           </div>
           <p class="text-center text-sm text-gray-400">
-            Max dumbbell weight is typically {DEFAULT_MAX_DUMBBELL_WEIGHT} lbs for adjustable dumbbells. Set to 0 to disable equivalent reps,
-            or enter your max weight to see equivalent reps when target weights exceed it.
+            Max dumbbell weight is typically {DEFAULT_MAX_DUMBBELL_WEIGHT} lbs for adjustable dumbbells. Set to 0 to disable equivalent
+            reps, or enter your max weight to see equivalent reps when target weights exceed it.
           </p>
         </div>
       {/if}
@@ -598,7 +598,8 @@
                 <label for="set-{index}" class="text-lg text-gray-200">
                   Set {index + 1} ({currentExerciseData.currentPhaseName === 'Peak Phase'
                     ? currentPhase.repsPerSet[index]
-                    : currentPhase.repsPerSet} reps @ {targetWeights[index]} lbs)
+                    : currentPhase.repsPerSet}
+                  reps @ {targetWeights[index]} lbs)
                 </label>
                 {#if index === currentPhase.sets - 1}
                   <input
@@ -620,9 +621,7 @@
                 {/if}
               </div>
               {#if equivalentReps !== null}
-                <p class="ml-0 text-sm text-cyan-400">
-                  Use {currentExerciseData.maxDumbbellWeight} lbs × {equivalentReps} reps
-                </p>
+                <p class="ml-0 text-sm text-cyan-400">Use {currentExerciseData.maxDumbbellWeight} lbs × {equivalentReps} reps</p>
               {/if}
             </div>
           {/each}
