@@ -17,10 +17,10 @@
   "devDependencies": {
     "@sveltejs/adapter-auto": "10.0.0",
     "@sveltejs/adapter-netlify": "7.1.2",
-    "@sveltejs/kit": "3.7.0",
+    "@sveltejs/kit": "3.7.1",
     "@sveltejs/vite-plugin-svelte": "7.4.0",
     "@tailwindcss/vite": "4.3.5",
-    "svelte": "5.63.0",
+    "svelte": "5.64.0",
     "svelte-check": "4.8.2",
     "tailwindcss": "4.3.5",
     "tslib": "2.9.1",
